@@ -190,6 +190,7 @@ class MoranProcess2D:
         return self._curr_grid
 
     @curr_grid.setter
+    @curr_grid.setter
     def curr_grid(self, curr_grid):
         """Python setter."""
         self._curr_grid = curr_grid
